@@ -1,0 +1,8 @@
+{
+  "name": "Tłumacz Podróżnika (Travel Helper)",
+  "description": "An intelligent travel companion that analyzes photos to provide context, suggested questions in the local language, and translates spoken replies back to Polish.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
